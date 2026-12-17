@@ -1,0 +1,31 @@
+LIFE PLANNER: APP PARA O GITHUB PAGES (com sincronização)
+
+1) COLOCAR NO AR (uma vez)
+- No GitHub, abra o repositório PÚBLICO do app (o que já tem o Life Planner) ou crie um novo.
+- Envie TODOS os arquivos desta pasta (index.html, sw.js, manifest.webmanifest e as imagens) substituindo os antigos.
+- Em Settings > Pages, a fonte deve ser "Deploy from a branch", branch main, pasta / (root).
+- O endereço fica assim: https://USUARIO.github.io/REPOSITORIO/
+- Este repositório do app é público, mas NÃO contém seus dados. Seus dados ficam no aparelho e, se você ligar a sincronização, num outro repositório PRIVADO e criptografado.
+
+2) INSTALAR NO IPHONE
+- Abra o endereço no Safari, toque em Compartilhar e em "Adicionar à Tela de Início".
+- Depois de uma atualização do app, feche o app e abra de novo (duas vezes, se a versão antiga aparecer).
+
+3) SINCRONIZAR ENTRE APARELHOS (uma vez em cada aparelho)
+No app: Ajustes > Backup > aba Sincronização (tem o passo a passo na própria tela).
+Resumo:
+a) No GitHub, crie um repositório NOVO e PRIVADO só para os dados (ex.: life-planner-dados).
+b) Crie uma chave: Settings > Developer settings > Personal access tokens > Fine-grained tokens > Generate new token. Em "Only select repositories" escolha o repositório de dados. Em Permissions > Repository permissions coloque "Contents: Read and write". Copie o código (github_pat_...).
+c) No app, cole o nome do repositório (usuario/life-planner-dados), a chave e escolha uma senha de criptografia (mínimo 8 caracteres; anote em lugar seguro, sem ela os dados da nuvem não abrem).
+d) No outro aparelho, repita com o MESMO repositório e a MESMA senha.
+
+SEGURANÇA
+- Tudo é criptografado no aparelho (AES-256) antes de sair. O GitHub só guarda texto embaralhado.
+- O app só aceita repositório privado.
+- Antes de trazer dados da nuvem, o app guarda uma cópia dos dados do aparelho em "Pontos de restauração".
+- Se dois aparelhos mudarem ao mesmo tempo, o app pergunta qual versão manter.
+- A chave e a senha ficam guardadas só no aparelho. Se perder um aparelho, revogue a chave no GitHub.
+- Continue fazendo o backup em arquivo de vez em quando.
+
+ÍCONE
+O ícone do app agora é o "LP" (fonte Fraunces, a mesma da logo) com estrelinhas. Se o iPhone continuar mostrando o ícone antigo, apague o atalho da tela de início e adicione de novo pelo Safari.
